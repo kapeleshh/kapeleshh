@@ -43,6 +43,10 @@
 ![RAG](https://img.shields.io/badge/RAG_Systems-00BFA5?style=flat-square)
 ![Whisper](https://img.shields.io/badge/Whisper_ASR-FF6F00?style=flat-square)
 ![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-7C3AED?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-FF6B6B?style=flat-square)
+![Embeddings](https://img.shields.io/badge/Embeddings-6366F1?style=flat-square)
+![Fine-Tuning](https://img.shields.io/badge/Fine--Tuning-F59E0B?style=flat-square)
 
 **Computer Vision · Signal**
 
@@ -51,14 +55,17 @@
 ![MNE](https://img.shields.io/badge/MNE_EEG-4CAF50?style=flat-square)
 ![Time Series](https://img.shields.io/badge/Time--Series-FF5722?style=flat-square)
 
-**Edge · Cloud · DevOps**
+**MLOps · Edge · Cloud · DevOps**
 
-![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![Jetson](https://img.shields.io/badge/NVIDIA_Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Model Registry](https://img.shields.io/badge/Model_Registry-34D399?style=flat-square)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![Jetson](https://img.shields.io/badge/NVIDIA_Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white)
 
 </div>
 
