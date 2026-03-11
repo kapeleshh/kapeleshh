@@ -48,12 +48,18 @@
 ![Embeddings](https://img.shields.io/badge/Embeddings-6366F1?style=flat-square)
 ![Fine-Tuning](https://img.shields.io/badge/Fine--Tuning-F59E0B?style=flat-square)
 
-**Computer Vision · Signal**
+**Computer Vision · Neurotech · Signal**
 
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square)
 ![MNE](https://img.shields.io/badge/MNE_EEG-4CAF50?style=flat-square)
 ![Time Series](https://img.shields.io/badge/Time--Series-FF5722?style=flat-square)
+![BCI](https://img.shields.io/badge/BCI-E91E63?style=flat-square)
+![ERP / P300](https://img.shields.io/badge/ERP_%2F_P300-9C27B0?style=flat-square)
+![qEEG](https://img.shields.io/badge/qEEG-673AB7?style=flat-square)
+![Neuroimaging](https://img.shields.io/badge/Neuroimaging-00ACC1?style=flat-square)
+![Cognitive Computing](https://img.shields.io/badge/Cognitive_Computing-26A69A?style=flat-square)
+![Brain Connectivity](https://img.shields.io/badge/Brain_Connectivity-8BC34A?style=flat-square)
 
 **MLOps · Edge · Cloud · DevOps**
 
