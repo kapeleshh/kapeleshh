@@ -189,7 +189,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kapeleshh)
 [![Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kapeleshh@gmail.com)
-[![Google Scholar](https://img.shields.io/badge/Research_Papers-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com)
 
 <br>
 
