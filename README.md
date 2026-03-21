@@ -83,6 +83,28 @@
 <tr>
 <td width="50%" valign="top">
 
+### 💰 [KashU](https://github.com/kapeleshh/kashU) — Investment Portfolio Tracker ⭐1
+> Privacy-focused, **offline-first Flutter app** to track stocks, mutual funds, metals,
+> crypto & deposits in one place. Live prices via Yahoo Finance, CoinGecko & MFAPI.in.
+> Smart search, asset allocation charts, FD/RD calculator, multi-currency support.
+
+`Flutter` `Dart` `Riverpod` `Hive` `Yahoo Finance` `CoinGecko`
+
+</td>
+<td width="50%" valign="top">
+
+### 🏃 [Fitness Coach](https://github.com/kapeleshh/fitness_coach) — AI Wellness Platform
+> Transforms **Garmin wearable data** into actionable health insights via a Flutter app.
+> 86 days of personal data: sleep, HRV, Body Battery, stress & activity. Roadmap includes
+> GPT-4 AI coach, ML predictions & correlation analysis engine.
+
+`Flutter` `Dart` `Python` `FastAPI` `Garmin API` `OpenAI` `scikit-learn`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🍳 [Cookify](https://github.com/kapeleshh/cookify2) — Multimodal AI Pipeline
 > Converts cooking videos → structured JSON recipes by fusing **CV + ASR + NLP**.
 > Scene detection, IoU tracking, 70+ kitchen/ingredient classes, Flask webapp.
@@ -117,28 +139,6 @@
 > Stimulus-response tagging with deep learning signal processing.
 
 `EEG` `Deep Learning` `Signal Processing` `BCI` `Python`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💰 [KashU](https://github.com/kapeleshh/kashU) — Investment Portfolio Tracker ⭐1
-> Privacy-focused, **offline-first Flutter app** to track stocks, mutual funds, metals,
-> crypto & deposits in one place. Live prices via Yahoo Finance, CoinGecko & MFAPI.in.
-> Smart search, asset allocation charts, FD/RD calculator, multi-currency support.
-
-`Flutter` `Dart` `Riverpod` `Hive` `Yahoo Finance` `CoinGecko`
-
-</td>
-<td width="50%" valign="top">
-
-### 🏃 [Fitness Coach](https://github.com/kapeleshh/fitness_coach) — AI Wellness Platform
-> Transforms **Garmin wearable data** into actionable health insights via a Flutter app.
-> 86 days of personal data: sleep, HRV, Body Battery, stress & activity. Roadmap includes
-> GPT-4 AI coach, ML predictions & correlation analysis engine.
-
-`Flutter` `Dart` `Python` `FastAPI` `Garmin API` `OpenAI` `scikit-learn`
 
 </td>
 </tr>
