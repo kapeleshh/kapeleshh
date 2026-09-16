@@ -17,7 +17,7 @@
 
 <div align="center">
 
-| 🧑‍💻 4+ Years in AI | 📦 22 Public Repos | 📄 3 Research Publications | 🧠 6 AI Domains | 🌏 Based in Japan |
+| 🧑‍💻 6+ Years in AI | 📦 22 Public Repos | 📄 3 Research Publications | 🧠 6 AI Domains | 🌏 Based in Japan |
 |:---:|:---:|:---:|:---:|:---:|
 | Production ML Systems | Python · PyTorch · AWS | IEEE · APSIPA · MDPI | CV · NLP · EEG · LLMs · Edge · MLOps | IIT Madras · KAIST |
 
